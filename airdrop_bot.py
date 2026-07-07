@@ -9,8 +9,8 @@ from web3 import Web3
 # === CONFIG ===
 TELEGRAM_TOKEN = "YOUR_TELEGRAM_BOT_TOKEN"
 CHAT_ID = "YOUR_CHAT_ID"
-WALLET_LAMA = Web3.to_checksum_address("0x_YOUR_OLD_WALLET")
-WALLET_BARU = Web3.to_checksum_address("0x_YOUR_SAFE_WALLET")
+WALLET_LAMA = "0x_YOUR_OLD_WALLET"  # Web3.to_checksum_address("0x...")
+WALLET_BARU = "0x_YOUR_SAFE_WALLET"  # Web3.to_checksum_address("0x...")
 PRIVATE_KEY = "YOUR_PRIVATE_KEY"
 
 CHAINS = {
