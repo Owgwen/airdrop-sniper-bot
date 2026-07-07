@@ -1,0 +1,15 @@
+[Unit]
+Description=Airdrop Sniper Bot
+After=network.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/home/ubuntu
+ExecStart=/home/ubuntu/airdrop-bot-env/bin/python /home/ubuntu/airdrop_bot.py
+Restart=always
+RestartSec=15
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,21 @@
+# Private keys, tokens, wallets
+*.key
+*.pem
+.env
+secrets.py
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
